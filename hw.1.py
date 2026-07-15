@@ -12,16 +12,16 @@ class GameScreen:
         self.BLUE = (0, 120, 255)
         self.BLACK = (0, 0, 0)
 
-        # Font
+        
         self.font = pygame.font.SysFont("Arial", 32)
 
     def draw_elements(self):
         self.screen.fill(self.WHITE)
 
-        # Rectangle
+        
         pygame.draw.rect(self.screen, self.BLUE, (200, 150, 200, 100))
 
-        # Text
+
         text_surface = self.font.render("Hello, Pygame!", True, self.BLACK)
         self.screen.blit(text_surface, (210, 160))
 
