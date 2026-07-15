@@ -22,7 +22,7 @@ class GameScreen:
         pygame.draw.rect(self.screen, self.BLUE, (200, 150, 200, 100))
 
 
-        text_surface = self.font.render("Hello, Pygame!", True, self.BLACK)
+        text_surface = self.font.render("Hello World!", True, self.BLACK)
         self.screen.blit(text_surface, (210, 160))
 
     def run(self):
